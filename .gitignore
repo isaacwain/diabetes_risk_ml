@@ -1,0 +1,31 @@
+﻿# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Data ---
+# keep raw data (small & public) but ignore processed outputs
+data/processed/
+
+# --- Models & outputs ---
+models/
+reports/figures/
+
+# --- Logs ---
+*.log
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code ---
+.vscode/
